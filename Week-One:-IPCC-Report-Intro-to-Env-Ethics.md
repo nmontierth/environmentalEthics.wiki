@@ -48,6 +48,39 @@ It's difficult to pinpoint a reason for floods. There are several significant fa
 Because of the difficulties in observation, the effect of climate change on flooding is uncertain for more of the world, outside of cold regions where snowmelt has significantly increased streamflow. The IPCC, however, does conclude with high confidence that the increases in extreme rainfall will increase the magnitude/frequency of pluvial flooding.
 
 ### Drought
+Droughts also have many types, and are difficult to simplify into a single source of attribution.
+
+![image](https://user-images.githubusercontent.com/81336537/130642692-20ab4b62-b3fb-4e36-845d-af97b6e22555.png)
+
+Not very conclusive. Few regions show _observed_ increases in meteorological drought. Those that do reside in Africa and South America. 
+
+Agricultural and ecological drought increases, however, exist in basically all continents/regions. 
+> There is medium confidence, that “human-induced climate change has contributed to increases in agricultural and ecological droughts in some regions due to ET increases”.
+
+Trends in precipitation are not the main drivers of global trends in droughts. Rather, they are affected by both thermodynamic and dynamic processes.
+
+![image](https://user-images.githubusercontent.com/81336537/130643844-c703112d-8f65-4473-9693-649177c36d53.png)
+
+### Tropical Cyclones
+Quantifying the effect of climate change of TCs is challenging in part because extreme storms are rare, short-lived, local and influenced by a high degree of random variability. 
+
+Findings:
+* Likely that global proportion of category 3-5 TCs have increased over the past 40 years
+* Very likely that the average location where TCs reach their peak wind-intensity has migrated poleward in the western North Pacific since the 1940s
+* Likely that TC translation speed has slowed since 1900
+
+It is more likely than not that the slowdown of TC translation speed over the US has contributions from anthropogenic forcing.
+
+### Compound Events
+Findings:
+* There is high confidence that the “land area affected by concurrent extremes has increased”
+* There is medium confidence that weather conditions that promote wildfires (fire weather) have become more probable in southern Europe, northern Eurasia, the US, and Australia over the last century.
+
+
+
+
+
+
 
 
 
