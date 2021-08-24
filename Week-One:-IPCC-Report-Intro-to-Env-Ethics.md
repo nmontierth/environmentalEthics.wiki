@@ -92,6 +92,9 @@ All five SSPs bring the planet to a 1.5 C increase between now and 2040.
 
 ![image](https://user-images.githubusercontent.com/81336537/130649021-9967f46e-72fc-4f9d-ae17-f49496525e73.png)
 
+### Sea Level
+> “Over the next 2000 years, global mean sea level will rise by about 2 to 3 m [7-10 ft] if warming is limited to 1.5°C, 2 to 6 m [7-20 ft] if limited to 2°C, and 19 to 22 m [62-72 feet] with 5°C of warming, and it will continue to rise over subsequent millennia (low confidence).”
+
 
 
 
