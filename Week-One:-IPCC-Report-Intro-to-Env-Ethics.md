@@ -31,6 +31,7 @@ IPCC Projections for changes in global temperatures, as a result of global warmi
  ### Heavy Rainfall
 Found evidence for increasing rainfall extremes for Europe, North America and Asia.
 > Heavy precipitation has likely increased on the continental scale over these three continents
+
 Estimates that each degree of global warming results in a 4-8 percent increase in water vapour, globally.
 
 ![image](https://user-images.githubusercontent.com/81336537/130640782-5c11d403-0a84-45eb-a7cb-9421ec02dbef.png)
