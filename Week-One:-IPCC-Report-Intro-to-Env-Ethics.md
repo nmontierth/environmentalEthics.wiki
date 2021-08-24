@@ -11,19 +11,44 @@ _The following notes are taken from https://www.carbonbrief.org/explainer-what-t
 
 ### Attribution
 Attribution is an emerging as a growing field of climate research. It assesses whether, and to what extent, human-caused climate change affects the probability and outcomes of extreme weather events.
-* Found that the record rainfall from Harvey was 3x more likely because of human behaviors.
-* Found that Europe's record-breaking heatwave was 100x more likely.
+* Record rainfall from Harvey was 3x more likely because of human drivers
+* Europe's record-breaking heatwave was 100x more likely as a result of human drivers
 
 ![image](https://user-images.githubusercontent.com/81336537/130637139-916f20fb-992b-45ba-b16d-31f8db616fb0.png)
 
 ### Heat
-> "it is virtually certain that the frequency and intensity of hot extremes (including heatwaves) have increased and those of cold extremes have decreased on the global scale from 1950” -IPCC
+> "It is virtually certain that the frequency and intensity of hot extremes (including heatwaves) have increased and those of cold extremes have decreased on the global scale from 1950” -IPCC
 
 It attributes this claim to human-induced greenhouse gas forcing.
 
 **Radioactive Forcing -- the difference between incoming and outgoing radiation**
+**Climate Forcing -- radioactive forcing that effects the climate (climate drivers)**
 
-**Climate Forcings -- radioactive forcings that effect the climate (climate drivers)**
+IPCC Projections for changes in global temperatures, as a result of global warming, are shown below.
+
+![image](https://user-images.githubusercontent.com/81336537/130639380-068324d8-e241-4dbb-b273-a90f5d4bcba4.png)
+
+ ### Heavy Rainfall
+Found evidence for increasing rainfall extremes for Europe, North America and Asia.
+> Heavy precipitation has likely increased on the continental scale over these three continents
+Estimates that each degree of global warming results in a 4-8 percent increase in water vapour, globally.
+
+![image](https://user-images.githubusercontent.com/81336537/130640782-5c11d403-0a84-45eb-a7cb-9421ec02dbef.png)
+
+### Flooding
+There are two types of floods:
+1. Pluvial floods -- surface water/flash flooding
+2. Fluvial floods -- river/stream overflows its banks
+
+It's difficult to pinpoint a reason for floods. There are several significant factors such as human management, soil moisture, etc. For this reason, scientists study streamflow. 
+
+**Streamflow -- the flow of water through a river channel**
+
+Because of the difficulties in observation, the effect of climate change on flooding is uncertain for more of the world, outside of cold regions where snowmelt has significantly increased streamflow. The IPCC, however, does conclude with high confidence that the increases in extreme rainfall will increase the magnitude/frequency of pluvial flooding.
+
+### Drought
+
+
 
 
 
