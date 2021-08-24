@@ -76,10 +76,21 @@ Findings:
 * There is high confidence that the “land area affected by concurrent extremes has increased”
 * There is medium confidence that weather conditions that promote wildfires (fire weather) have become more probable in southern Europe, northern Eurasia, the US, and Australia over the last century.
 
+## Yale Climate Connections
+### Summary
+* More likely than not that we will reach 1.5 C warming by 2040
+* With every additional increment of global warming, changes in extremes continue to become larger.
 
+### Emission Scenarios
+This assessment draws on a set of five emission scenarios, called shared socioeconomic pathways (SSPs)
 
+![image](https://user-images.githubusercontent.com/81336537/130648498-b9a669da-f933-423d-b165-5f7d2d34a590.png)
 
+SSP1-1.9 assumes that total global CO2 emissions will drop by roughly 25% by 2030 and about 50% by 2035
 
+All five SSPs bring the planet to a 1.5 C increase between now and 2040.
+
+![image](https://user-images.githubusercontent.com/81336537/130649021-9967f46e-72fc-4f9d-ae17-f49496525e73.png)
 
 
 
