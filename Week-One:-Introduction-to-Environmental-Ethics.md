@@ -28,11 +28,28 @@ The argument against individual moral relativism is that one can often find, and
 
 Moral disagreement does not make sense from the perspective of moral relativism given the argument always centers around an entity and the entities are, by definition of relativism, separate. Thus disagreement cannot exist between entities.
 
-Finally, there are complications in defining the bounds of a culture/society/etc. Adequate reasoning must be provided for the bounds, in a way that unites the entity in its claims.
+Finally, there are complications in defining the bounds of a culture/society/etc. Adequate reasoning must be provided for the bounds, in a way that unites the entity in its claims without misrepresenting the entity it means to represent.
 
 ## Moral Objectivism
 _Moral Objectivism_ is the view that at least some moral claims can be objectively correct, or better or worse than others.
 
 Most ethicists subscribe to this view. In a way, it is the middle ground between moral relativism and moral absolutism.
+
+## Ethics and Evolutionary Advantage
+Folks find the views of morality to naturally lead to evolutionary advantage. For example, moral principles such as not lying promote social cooperation, which results in evolution. Evolutionary biologists subscribe to this idea that morality, like all human behavior, is a product of evolution and natural selection.
+
+Two problems with this idea:
+  1) Morality as a product of evolution isn't the same as its contents being matters of evolutionary advantage. Just because a thing comes from evolution does not mean it is designed to best promote evolution.
+  2) This view would require the following premises to be added to every argument:
+    * "Everything that increases/decreases evolutionary fitness is right/wrong
+
+The premises above would suggest that reproductive success is the most important moral value. 
+
+## What Ethics Is
+Three main schools of thought in ethics:
+  1) Utilitarianism
+  2) Deontology
+  3) Virtue Ethics
+
 
 
