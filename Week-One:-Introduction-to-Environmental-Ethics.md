@@ -12,8 +12,8 @@ Ethics differs from other branches of philosophy. To investigate this, consider 
 *   Anthropology-- how do beliefs about lying _differ across cultures_?
 *   Ethics-- _is_ lying wrong?
 
-> Normative-- prescriptions (says what should be done) or evaluations (says what's good or bad)
-Descriptive-- the way the world is, was, or will be
+> Normative: prescriptions (says what should be done) or evaluations (says what's good or bad)
+Descriptive: the way the world is, was, or will be
 
 The questions asked by ethics are referred to as _normative questions_. Given this, ethicists approach a question in a different way than scientists. Instead of finding answers from testing a hypothesis by collecting data, ethics relies on a method that evaluates arguments.
 
@@ -50,6 +50,24 @@ Three main schools of thought in ethics:
   1) Utilitarianism
   2) Deontology
   3) Virtue Ethics
+
+### Utilitarianism
+_What would make the world a better place?_ Utilitarianism claims a better world is a world with more _utility_ in it. 
+> Utility: well-being or welfare
+
+Hedonistic Utilitarianism: defines utility as happiness (John Stuart Mill and Jeremy Bentham)
+Preference-Satisfaction Utilitarianism: defines utility as one's preferences being satisfied (modern-day utilitarians)
+
+### Deontology
+_What is it OK or not OK to do?_ Deontology classifies actions into three categories: forbidden, permitted, and required. It's commonly referred to as duty-based ethics. 
+
+It is forbidden to violate one's autonomy and it is requires to treat other rational beings with respect.
+
+### Virtue Ethics
+_What kind of person should I try to be?_ Virtue ethics describes some traits as virtues and others as vices. Central to virtue ethics is the evaluation of character traits rather than actions or states of the world.
+
+Aristotle's Doctrine of the Mean-- the virtuous state is the mean between two extremes, of which both are vices.
+
 
 
 
