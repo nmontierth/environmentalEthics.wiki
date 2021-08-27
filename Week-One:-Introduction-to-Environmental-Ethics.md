@@ -12,3 +12,27 @@ Ethics differs from other branches of philosophy. To investigate this, consider 
 *   Anthropology-- how do beliefs about lying _differ across cultures_?
 *   Ethics-- _is_ lying wrong?
 
+> Normative-- prescriptions (says what should be done) or evaluations (says what's good or bad)
+Descriptive-- the way the world is, was, or will be
+
+The questions asked by ethics are referred to as _normative questions_. Given this, ethicists approach a question in a different way than scientists. Instead of finding answers from testing a hypothesis by collecting data, ethics relies on a method that evaluates arguments.
+
+Arguments consist of _premises_ and _conclusions_. When evaluating arguments, philosophers evaluate whether the reasoning is good and whether the _premises_ are true. If both are true, the argument is _sound_.
+
+## Moral Relativism
+_Moral Relativism_ is the view that ethical claims are relative rather than objective.
+
+Moral relativism simplifies to the idea that your ethical claims are by definition correct as they are _**your**_ claims. Ethicists disagree with this simplification. 
+
+The argument against individual moral relativism is that one can often find, and acknowledge, flaws in their own past claims while the relativist is left believing that your claims were indeed correct for you. Arguments against cultural moral relativism acknowledge that the claims of one's culture often misrepresent the claims of its people and view the ethical stances of all cultures equally.
+
+Moral disagreement does not make sense from the perspective of moral relativism given the argument always centers around an entity and the entities are, by definition of relativism, separate. Thus disagreement cannot exist between entities.
+
+Finally, there are complications in defining the bounds of a culture/society/etc. Adequate reasoning must be provided for the bounds, in a way that unites the entity in its claims.
+
+## Moral Objectivism
+_Moral Objectivism_ is the view that at least some moral claims can be objectively correct, or better or worse than others.
+
+Most ethicists subscribe to this view. In a way, it is the middle ground between moral relativism and moral absolutism.
+
+
