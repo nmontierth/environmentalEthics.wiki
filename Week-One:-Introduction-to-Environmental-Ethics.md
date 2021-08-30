@@ -69,5 +69,17 @@ _What kind of person should I try to be?_ Virtue ethics describes some traits as
 Aristotle's Doctrine of the Mean-- the virtuous state is the mean between two extremes, of which both are vices.
 
 
+## Lecture Notes
+
+### Consequentialism
+What matters is the outcome of an action, not the intention
+
+### Utilitarianism
+Only consequences matter.
+
+### Deontology (Kant)
+Intentions matter. Consider everyone in the universe performs the action to evaluate its morality. Issues in universal theories. Dueling duties.`
+My main question: How are biases/one's circumstances considered in universal theories???
+
 
 
