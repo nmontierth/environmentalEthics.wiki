@@ -7,4 +7,6 @@ In 2018, the European Academies' Science Advisory Council found existing negativ
 
 # Lecture Notes
 ## Collective Responsibility vs Individual Responsibility
-How do we generate change? Policy? Movements? 
+How do we generate change? Policy? Movements? Who should be blamed when catastrophy strikes?
+
+## 
