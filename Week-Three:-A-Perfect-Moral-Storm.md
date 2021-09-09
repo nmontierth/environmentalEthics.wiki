@@ -1,4 +1,4 @@
-# Three Different Storms
+# Lecture: Three Different Storms
 
 ## Global
 ### Dispersion of Causes and Effects
@@ -45,3 +45,11 @@ In CC can take many forms:
 * Hypocrisy
 
 WE ARE BAD AT ASSESSING OUR OWN RISKS
+
+# Reading
+
+### Collective v Individual Rationality at an International Scale
+"This is paradoxical because it implies if individual agents act rationally in terms of their own interests, then they collectively undermine those interests" --Tragedy of the Commons
+
+
+
