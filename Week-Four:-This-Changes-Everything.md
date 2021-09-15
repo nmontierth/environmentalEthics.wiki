@@ -1,4 +1,4 @@
-# Introduction
+# This Changes Everything (Introduction)
 Cognitive dissonance of everyone involved in causing climate change. Example of the plane sinking into the hot tarmac and passengers still going to their destination (burning more fossil fuels despite directly seeing the impacts of their actions).
 Author sees potential in climate change being a rare catalyst for global equity and increase in quality of life. The solution to climate change requires the development and implementation of new technologies everywhere-- something that could very well boost the economies and quality of life within poor, less developed nations.
 
@@ -45,6 +45,13 @@ Perhaps there is hope in Social Democracy? Their citizens bike, use public trans
 
 ## Some Warnings, Unheeded
 Rachel Carson's _Silent Spring_ "the attempts to turn nature into a mere cog in the American industrial machine have grown so massive that combining capitalism with conservation requires significantly more than protecting a few pockets of green". She focused on DDT.
+
+# The Historical Roots of Our Ecological Crisis
+Argues that the extractivist 'spirit' of science originates in Christian _anthropocentrism_. Ex. every item in physical creation is to serve man's purpose. Christianity established a dualism of man and nature but also insisted that it is God's will that man exploit nature for his proper ends.
+
+Where do our values come from?
+
+Intrinsic value vs Instrumental Value
 
 
 
