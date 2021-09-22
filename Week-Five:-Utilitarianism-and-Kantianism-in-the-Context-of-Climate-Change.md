@@ -20,7 +20,9 @@ Utilitarianism is committed to non-complacency (behaviors should be dynamically 
 
 ## Kantianism: The Basics
 There are some actions that are right or wrong in themselves regardless of their consequences.
+
 **Kant's Formula of Humanity: You must always treat others as 'ends-in-themselves', and never as 'mere means'**
+
 Rightness is embodied in the principle behind the action not in what results from the action.
 
 ### Kant and Climate Change (Walla)
