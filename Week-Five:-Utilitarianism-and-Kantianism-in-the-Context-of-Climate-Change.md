@@ -27,3 +27,5 @@ Rightness is embodied in the principle behind the action not in what results fro
 
 ### Kant and Climate Change (Walla)
 Argues that a Kantian moral theory (duty-based ethics/deontology) is inadequate in the face of climate change. It focuses too much on individual virtue and agency.
+
+**Big picture: trying to fit a framework of traditional ethical theories into the modern day issue of climate change is challenging**
