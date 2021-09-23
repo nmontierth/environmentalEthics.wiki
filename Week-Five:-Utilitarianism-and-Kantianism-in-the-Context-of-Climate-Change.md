@@ -50,11 +50,26 @@ If you have the ability to stop a killer and you don't, are you morally pure for
 Focuses on the consequences of our actions and intentions are irrelevant.
 
 The weight by which consequences are measured is in terms of happiness. Our goal should be to maximize happiness.
-## Formation of utilitarianism
-utilitarians agree that a moral theory should apply equally to everone. For this to be the case, it must be grounded in something thats intuitive (seeking pleasure and avoiding pain). 
+
+PAIN IS PAIN NO MATTER WHO EXPERIENCES IT
+## Formation
+Utilitarians agree that a moral theory should apply equally to everyone. For this to be the case, it must be grounded in something thats intuitive (seeking pleasure and avoiding pain). 
 > hedonistic-- the good is equal to the pleasant
 
 > egoistic-- pursuit of one's own good
 
 Utilitarianism is hedonistic and other-regarding. The principle of utility is that we must produce the most good to the most people.
+
+## Perception 
+Moral decisions made from the perspective of a benevolent, disinterested spectator. This creates a disposition of good will. Yields a fair, unbiased judgement.
+
+## Critiques of utilitarianism
+It is a demanding moral theory and no moral theory ought to demand the taking of an innocent life.
+
+## Act Utilitarianism (Classical)
+In any situation, choose the action that produces the greatest good for the greatest number.
+
+## Rule Utilitarianism (Maximize utility in the long run)
+We should live life by rules that are likely to lead to the greatest good for the greatest number.
+
 
