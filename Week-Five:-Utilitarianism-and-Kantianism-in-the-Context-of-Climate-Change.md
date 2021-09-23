@@ -72,4 +72,18 @@ In any situation, choose the action that produces the greatest good for the grea
 ## Rule Utilitarianism (Maximize utility in the long run)
 We should live life by rules that are likely to lead to the greatest good for the greatest number.
 
+# Kantianism
+Religion and morality are a terrible pairing. What is right requires reason.
 
+What we ought to do is usually not a moral choice, but just contingent on our desires (hypothetical imperatives)
+
+Morality is represented through categorical imperatives (commands non-contingent on desires. Moral obligations derived from pure reason)
+
+Moral law is totally knowable just by using your intellect (universal)
+
+## Formulations of the Categorical Imperative
+### Universalizability Principle
+Act only according to a maxim which should become universal law without contradiction
+
+### Formulation of Humanity
+Act so that you treat humanity as an end and never as a _mere_ means.
