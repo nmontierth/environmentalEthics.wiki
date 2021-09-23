@@ -116,3 +116,11 @@ Author defines as "non-calculative generators of action" somewhat separate from 
 
 ### The escape clause
 For a utilitarian, the commitment to non-contingency must have an escape clause for extreme cases (given someone a ride to a green summit, though emitting will save lives)
+
+# Kant and Climate Ethics
+## Applying the Categorical Imperative to Climate Change
+### Martin Schonfeld: a naturalistic interpretation
+Moral values mirror natural facts about the world and human nature. 
+>"It follows that morally permissible action is universalizable by virtue of being self- sustaining. A maxim of unrestrained consumption of the Earth’s resources would undermine itself and therefore be impermissible."
+>
+
