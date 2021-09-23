@@ -121,6 +121,24 @@ For a utilitarian, the commitment to non-contingency must have an escape clause 
 ## Applying the Categorical Imperative to Climate Change
 ### Martin Schonfeld: a naturalistic interpretation
 Moral values mirror natural facts about the world and human nature. 
->"It follows that morally permissible action is universalizable by virtue of being self- sustaining. A maxim of unrestrained consumption of the Earth’s resources would undermine itself and therefore be impermissible."
+First formulation: universality is similar to sustainability
+>"It follows that morally permissible action is universalisable by virtue of being self-sustaining. A maxim of unrestrained consumption of the Earth’s resources would undermine itself and therefore be impermissible."
 >
+Second formulation: humanity as ends-in-themselves
+> people naturally grow up to be independent and autonomous, and that to treat persons as ends in themselves is none other than treating them “as they are,” that is, as “potentials in time.” Moral values thus reflect natural facts about persons, not only facts and regularities in the world.
+>
+Third formulation: kingdom of ends must include a temporal aspect
+
+## Kant's Legal Theory and Climate Change
+
+Right “is the sum of the conditions under which the
+choice (Willkür) of one can be united with the choice of another in accordance with a universal law of freedom”.
+
+Kant's formal principle: Normatively speaking, I am unable to bind you in a way you could not bind me
+in return.
+
+Do environmentally harmful practices violate one's ability to exercise external freedoms? (Milk example)
+
+Therefore, while climate change is not a direct violation of external freedom, closing off adaptation possibilities to climate change refugees is.
+
 
