@@ -44,3 +44,16 @@ To achieve eudaimonia (a life well lived, human flourishing).
 
 **For Aristotle, eudaimonia is morality**
 
+# Utilitarianism
+If you have the ability to stop a killer and you don't, are you morally pure for not killing? Or are you morally dirty for not doing what is needed?
+
+Focuses on the consequences of our actions and intentions are irrelevant.
+
+The weight by which consequences are measured is in terms of happiness. Our goal should be to maximize happiness.
+## Formation of utilitarianism
+utilitarians agree that a moral theory should apply equally to everone. For this to be the case, it must be grounded in something thats intuitive (seeking pleasure and avoiding pain). 
+> hedonistic-- the good is equal to the pleasant
+> egoistic-- pursuit of one's own good
+
+Utilitarianism is hedonistic and other-regarding. The principle of utility is that we must produce the most good to the most people.
+
