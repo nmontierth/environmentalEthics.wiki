@@ -33,11 +33,14 @@ Argues that a Kantian moral theory (duty-based ethics/deontology) is inadequate 
 # Aristotle and Virtue Theory
 Ethical theory that emphasizes an individual's character over a set of rules. Argues that we are built with an innate desire to be virtuous.
 
-How can we define virtue? Doing the right thing, at the right time, in the right way to the right people. **Virtue is the mean between vices (extremes).**
+## How can we define virtue?
+Doing the right thing, at the right time, in the right way to the right people. **Virtue is the mean between vices (extremes).**
 
-How can we learn virtue? Virtue is a practical wisdom that cannot be learned in book but only through experiences. Character is developed through habituation. 
+## How can we learn virtue?
+Virtue is a practical wisdom that cannot be learned in book but only through experiences. Character is developed through habituation. 
 
-Why should one be virtuous? To achieve eudaimonia (a life well lived, human flourishing).
+## Why should one be virtuous?
+To achieve eudaimonia (a life well lived, human flourishing).
 
 **For Aristotle, eudaimonia is morality**
 
