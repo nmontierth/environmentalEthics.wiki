@@ -87,3 +87,29 @@ Act only according to a maxim which should become universal law without contradi
 
 ### Formulation of Humanity
 Act so that you treat humanity as an end and never as a _mere_ means.
+
+# When Utilitarians Should be Virtue Theorists
+Is Climate Change a moral problem? Kantians may deny that it is given that no one intends to bring about global changes in the environment. This reading assumes climate change to be a moral problem.
+
+Utilitarianism is a context-sensitive moral theory and assumptions regarding context must be established (no after-life, higher order power, our abstraction of reality is reality)
+
+## What is one's best contribution to the solution
+A utilitarian agent's best strategy could be hypocrisy (flying around the world advocating for change) or asceticism (minimizing one's own contribution without mind to others)
+
+## Non-contingency
+Argues that contingency requires sophisticated calculation. In large-scale collective action problems, this results in madness or cynicism. We should focus on non-calculative generators of behavior (virtues).
+
+## Applications of Utility
+Bentham and Mill were aware that the world comes to people in chunks of different sizes. Thus, they were promiscuous in their applications of utility to acts, motives, rules, policies, laws, etc.
+
+## Diving into the rejection of Utilitarian Calculation in the context of climate change
+
+### Coercive state power versus virtuous citizens
+Not mutually exclusive. This project is complementary to investigating shared or collective intentions as solutions to collective action problems.
+
+### What are virtues
+Author defines as "non-calculative generators of action" somewhat separate from moral structure.
+
+**HERE IS MY QUOTE FOR THE DISCUSSION**
+>"Given our nature, and the nature of our problem, non-contingency is more likely to be utility-maximizing than contingency. This is because contingency is likely to require calculation, and calculation is not likely to generate utility-maximizing behavior. Thus, in the face of our problem, utilitarians should take virtues seriously." jamieson, 13
+>
