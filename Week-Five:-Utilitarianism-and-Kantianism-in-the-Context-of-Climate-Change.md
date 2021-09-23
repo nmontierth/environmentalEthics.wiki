@@ -29,3 +29,15 @@ Rightness is embodied in the principle behind the action not in what results fro
 Argues that a Kantian moral theory (duty-based ethics/deontology) is inadequate in the face of climate change. It focuses too much on individual virtue and agency.
 
 **Big picture: trying to fit a framework of traditional ethical theories into the modern day issue of climate change is challenging**
+
+# Aristotle and Virtue Theory
+Ethical theory that emphasizes an individual's character over a set of rules. Argues that we are built with an innate desire to be virtuous.
+
+How can we define virtue? Doing the right thing, at the right time, in the right way to the right people. **Virtue is the mean between vices (extremes).**
+
+How can we learn virtue? Virtue is a practical wisdom that cannot be learned in book but only through experiences. Character is developed through habituation. 
+
+Why should one be virtuous? To achieve eudaimonia (a life well lived, human flourishing).
+
+**For Aristotle, eudaimonia is morality**
+
