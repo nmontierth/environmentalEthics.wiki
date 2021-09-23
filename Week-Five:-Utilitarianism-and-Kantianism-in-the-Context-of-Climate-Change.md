@@ -113,3 +113,6 @@ Author defines as "non-calculative generators of action" somewhat separate from 
 **HERE IS MY QUOTE FOR THE DISCUSSION**
 >"Given our nature, and the nature of our problem, non-contingency is more likely to be utility-maximizing than contingency. This is because contingency is likely to require calculation, and calculation is not likely to generate utility-maximizing behavior. Thus, in the face of our problem, utilitarians should take virtues seriously." jamieson, 13
 >
+
+### The escape clause
+For a utilitarian, the commitment to non-contingency must have an escape clause for extreme cases (given someone a ride to a green summit, though emitting will save lives)
