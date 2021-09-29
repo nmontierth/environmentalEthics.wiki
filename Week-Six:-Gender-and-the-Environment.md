@@ -6,7 +6,7 @@ Issues with the western concept of dualism in the context of man and nature.
 
 Seek to develop an ecological feminism that is both strategically useful (social movements) and theoretically rigorous is difficult.
 
-There is a need to dismiss the notion that a generalised 'patriarchy' is the villain behind the ecological crisis. This notion ties western culture to human culture. 
+There is a need to dismiss the notion that a generalized 'patriarchy' is the villain behind the ecological crisis. This notion ties western culture to human culture. 
 
 Furthermore there is also a need to recognize the gendered character of nature/culture dualism.
 
@@ -23,19 +23,3 @@ Random thought: maybe things should be viewed as instrumental only in the case w
 ## Dualism
 Descartes: mind/body dualism (I think therefore I am)
 Dualisms structure the way we think. It is an epistemological idea.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-++
