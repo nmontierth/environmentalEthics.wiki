@@ -10,7 +10,7 @@ There is a need to dismiss the notion that a generalised 'patriarchy' is the vil
 
 Furthermore there is also a need to recognize the gendered character of nature/culture dualism.
 
-Bookchin: the ecological crisis is a result of intra-human hierarchies and centralisations of power. Bookchin never separates this human/nature dualism. Conquering nature is viewed in the sense of a social symptom, rather than a social cause.
+Bookchin: the ecological crisis is a result of intra-human hierarchies and centralizations of power. Bookchin never separates this human/nature dualism. Conquering nature is viewed in the sense of a social symptom, rather than a social cause.
 
 ## Chapter 1: Feminism and Ecofeminism
 Woman's inclusion in the sphere of nature has contributed to their oppression.
@@ -18,6 +18,11 @@ Woman's inclusion in the sphere of nature has contributed to their oppression.
 How should we describe nature? "As everything that reason excludes"
 
 Random thought: maybe things should be viewed as instrumental only in the case where it can be recreated by humans
+
+# Lecture Notes
+## Dualism
+Descartes: mind/body dualism (I think therefore I am)
+Dualisms structure the way we think. It is an epistemological idea.
 
 
 
