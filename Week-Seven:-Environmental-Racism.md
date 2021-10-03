@@ -19,5 +19,8 @@ Local rule is not guaranteed, but rather granted by states. Therefore, the impos
 enforcement, (2) traded human health for profit, (3) placed the burden of proof on the "victims" and not the polluting industry, (4) legitimated human exposure to harmful chemicals, pesticides, and hazardous substances, (5) promoted "risky" technologies such as incinerators, (6) exploited the vulnerability of economically and politically disenfranchised communities, (7) subsidized ecological destruction, (8) created an industry around risk assessment, (9) delayed cleanup actions, and (10) failed to develop pollution prevention as the overarching and dominant strategy.'
 The mission of the federal EPA was never designed to address environmental policies and practices that result in unfair, unjust, and inequitable outcomes. EPA and other government officials are not likely to ask the questions that go to the heart of environmental injustice: What groups are most affected? Why are they affected? Who did it? What can be done to remedy the problem? How can the problem be prevented? Vulnerable communities, populations, and individuals often fall between the regulatory cracks. (155)
 
+Three Broad Categories of Equity: Procedural Equity, Geographic Equity, and Social Equity
+
+
 
 
