@@ -21,6 +21,16 @@ The mission of the federal EPA was never designed to address environmental polic
 
 Three Broad Categories of Equity: Procedural Equity, Geographic Equity, and Social Equity
 
+## The Impact of Racial Apartheid
+Apartheid-type housing and development policies have limited mobility, job opportunities, etc. for African Americans. 
+
+> The Commission for Racial Justice's landmark Toxic Wastes and Race study found race to be the single most important factor (i.e., more important than
+income, home ownership rate, and property values) in the location of abandoned toxic waste sites. (160)
+
+> Elevated public health risks are found in some populations even when social class is held constant. For example, race has been found to be independent of class in the distribution of air pollution,32 contaminated fish consumption,3 location of municipal landfills and incinerators,34 toxic waste dumps,3 cleanup of superfund sites,36 and lead poisoning in children. (161)
+
+## The Right to Breathe Clean Air
+
 
 
 
