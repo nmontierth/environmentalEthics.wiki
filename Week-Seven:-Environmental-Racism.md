@@ -33,4 +33,19 @@ income, home ownership rate, and property values) in the location of abandoned t
 
 
 # Lecture
-Two fundamental dimensions to environmental justice: distributive justice (how environmental burdens and benefits are distributed within a population) and participatory justice.
+Two fundamental dimensions to environmental justice: distributive justice (how environmental burdens and benefits are distributed within a population) and participatory justice (the direct participation of those affected most by a particular decision). 
+
+Lawrence Summers Memo for the World Bank (Chief Economist of the World Bank) WOW
+
+## Bullard: Environmental Framework
+Procedural Equity: the extent to which laws and regulations are applied uniformly and in a non=discriminatory way
+Geographical Equity: the location and spatial configuration of communities and their proximity to environmental hazards, noxious facilities, and locally unwanted land uses (landfills, etc.)
+Social Equity: the role of sociological factors on environmental decisions making
+
+
+### The Environmental Justice Framework
+1) Incorporates the principle of the right of all individuals to be protected from environmental degradation
+2) Adopts a public health model of preventing as the preferred strategy
+3) Shifts the burden of proof to polluters who do harm
+4) Considers disparate impact and statistical weight, as opposed to intent, as a sufficient basis to infer discrimination.
+5) Redresses disproportionate impact through “targeted” action and resources. 
