@@ -32,5 +32,5 @@ income, home ownership rate, and property values) in the location of abandoned t
 ## The Right to Breathe Clean Air
 
 
-
-
+# Lecture
+Two fundamental dimensions to environmental justice: distributive justice (how environmental burdens and benefits are distributed within a population) and participatory justice.
