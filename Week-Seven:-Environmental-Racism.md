@@ -49,3 +49,6 @@ Social Equity: the role of sociological factors on environmental decisions makin
 3) Shifts the burden of proof to polluters who do harm
 4) Considers disparate impact and statistical weight, as opposed to intent, as a sufficient basis to infer discrimination.
 5) Redresses disproportionate impact through “targeted” action and resources. 
+
+## Discussion
+Cancer Alley in Louisiana
