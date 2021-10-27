@@ -78,7 +78,16 @@ The use-value of anything is a real quality of that thing.
 for unlimited growth would appear not as a sign of a healthy
 economy, but as a cancer on the body politic. "
 
+# Darwinian Dominion
+This book provides a popular counterargument to animal liberation by analyzing it through the context of evolutionary biology, human and animal psychology, culture and law. Instead of reading the whole thing, I will analyze a number of book reviews centered around it to develop a list of its main arguments
 
+## Adam Lomnicki
+* Good mice, bad mice and feeder mice. We treat them differently in a lab even though they are all mice (paradox).
+* Fails to address which creatures within the animal kingdom deserve to be treated humanely? Instead, relies on general statements about conscious and not conscious creatures.
+* "Animals of all species show a clear preference for their own kind: They associate and mate with their own species; they fight alongside their own kind against members of foreign species to secure resources; and they defend the young of their own species. Any species that did not show preference for its own kind would become extinct" WEAK ARGUMENT: Evolutionary theory does not know any mechanism that would allow selection of characters for the good of a species. The idea of evolution for the good of a species is an old, superficial and false concept based on a misunderstanding of Darwin's writing and the mechanism of evolutionary processes.
+* Suggests that there are shortcomings associated with applying scientific reasoning to form moral relations with animals
+
+##
 
 
 
