@@ -21,7 +21,7 @@ The environmental destructiveness of modern capitalism is an instance of this ir
 ### Chrematistic Rationality
 Aristotle: use-value production has a limit. Riches, that chrematistics strives for are unlimited.
 
-Chrematistics ad Utilitarian Ethics share a structure of reasoning.
+Chrematistics and Utilitarian Ethics share a structure of reasoning.
 
 1) Mathematical Calculability: requires qualitatively different goods to be translated into commensurable quantities.
 2) A value external to the object is postulated-- money
@@ -59,5 +59,26 @@ Utilitarianism is unable to give an adequate account of environmental ethics:
 1) Where some value is in its inherent nature not amenable to mathematical calculations, the attempt to mathematise it will almost always devalue it relative to those values that can be quantified by some agreed procedure.
 2) By treating values as external to the objects valued, the manner in which environmental goods are valued is falsified and trivialized.
 
- 
+#### Chrematistic Rationality
+* A feature of the economic structure of capitalism: the necessary form of rationality for agents within that structure
+* Economic theory identifies chrematistic rationality with practical rationality
+* A view of utilitarian ethics
+
+#### Environmental Perspective
+Urban habitat is moulded by an obsession with economic use of time and space to produce an end product.
+End benefit is isolated from its environment and history
+
+#### Science
+Chrematistic rationality stops science short of achieving a use-value as often it's products present a market value which is the only motivation for scientists backed by military or commercial use.
+
+#### Use-values
+The use-value of anything is a real quality of that thing. 
+
+"For in use-value terms the drive
+for unlimited growth would appear not as a sign of a healthy
+economy, but as a cancer on the body politic. "
+
+
+
+
 
